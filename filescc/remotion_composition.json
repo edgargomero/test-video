@@ -1,0 +1,421 @@
+{
+  "meta": {
+    "title": "2026 Agentic Coding Trends Report",
+    "subtitle": "How coding agents are reshaping software development",
+    "source": "Anthropic / Claude Code",
+    "totalDurationSeconds": 380,
+    "fps": 30,
+    "totalFrames": 11400,
+    "resolution": { "width": 1920, "height": 1080 }
+  },
+  "scenes": [
+    {
+      "id": "title",
+      "slide": "slide-01.jpg",
+      "startTime": 0,
+      "endTime": 8,
+      "startFrame": 0,
+      "endFrame": 240,
+      "type": "title",
+      "headline": "2026 Agentic Coding Trends Report",
+      "subtitle": "How coding agents are reshaping software development",
+      "narration": "Two thousand twenty-six. Agentic Coding Trends Report. How coding agents are reshaping software development.",
+      "transition": "fade",
+      "animationNotes": "Fade in title, subtle zoom on background, text reveal from bottom"
+    },
+    {
+      "id": "toc",
+      "slide": "slide-02.jpg",
+      "startTime": 8,
+      "endTime": 18,
+      "startFrame": 240,
+      "endFrame": 540,
+      "type": "overview",
+      "headline": "Contents",
+      "keyPoints": ["Foundation trends", "Capability trends", "Impact trends"],
+      "narration": "This report covers eight key trends organized in three categories: foundation trends, capability trends, and impact trends that will define the future of coding.",
+      "transition": "slide-left",
+      "animationNotes": "Staggered bullet reveal, highlight each category"
+    },
+    {
+      "id": "foreword",
+      "slide": "slide-03.jpg",
+      "startTime": 18,
+      "endTime": 48,
+      "startFrame": 540,
+      "endFrame": 1440,
+      "type": "narrative",
+      "headline": "From Assistance to Collaboration",
+      "keyPoints": [
+        "2025: Agents moved to production",
+        "2026: Single agents → coordinated teams",
+        "60% AI usage, but only 0-20% fully delegated",
+        "AI is a collaborator, not a replacement"
+      ],
+      "stats": [
+        { "value": "60%", "label": "of work uses AI" },
+        { "value": "0-20%", "label": "fully delegated" }
+      ],
+      "narration": "In twenty twenty-five, coding agents moved from experimental tools to production systems shipping real features. In twenty twenty-six, single agents become coordinated teams. Tasks that took hours now complete with minimal human intervention. Engineers increasingly orchestrate long-running agent systems. But here's the key insight: developers use AI in roughly sixty percent of their work, yet report being able to fully delegate only zero to twenty percent of tasks. AI is a constant collaborator, not a replacement.",
+      "transition": "fade",
+      "animationNotes": "Stats animate in as counters, key quote highlights"
+    },
+    {
+      "id": "foundation-divider",
+      "slide": "slide-04.jpg",
+      "startTime": 48,
+      "endTime": 53,
+      "startFrame": 1440,
+      "endFrame": 1590,
+      "type": "section-divider",
+      "headline": "Foundation Trends",
+      "subtitle": "The Tectonic Shift",
+      "narration": "Foundation trends. The tectonic shift.",
+      "transition": "zoom-in",
+      "animationNotes": "Bold text zoom with background color wash"
+    },
+    {
+      "id": "trend1-part1",
+      "slide": "slide-05.jpg",
+      "startTime": 53,
+      "endTime": 88,
+      "startFrame": 1590,
+      "endFrame": 2640,
+      "type": "trend",
+      "trendNumber": 1,
+      "headline": "The SDLC Changes Dramatically",
+      "keyPoints": [
+        "Most significant change since the GUI",
+        "Tactical coding work shifts to AI",
+        "Engineers focus on architecture & strategy",
+        "Onboarding collapses from weeks to hours",
+        "Engineers become more full-stack"
+      ],
+      "diagram": "Traditional SDLC → Agent-driven SDLC with collapsed cycle time",
+      "narration": "Trend one: The software development lifecycle changes dramatically. The way we interact with computers is undergoing one of its most significant changes since the graphical user interface. Tactical work of writing, debugging, and maintaining code shifts to AI. Engineers focus on architecture, system design, and strategic decisions. Traditional onboarding timelines collapse from weeks to hours. And engineers become more full-stack, working effectively across frontend, backend, databases, and infrastructure.",
+      "transition": "slide-left",
+      "animationNotes": "SDLC diagram animates step by step, collapse animation"
+    },
+    {
+      "id": "trend1-part2",
+      "slide": "slide-06.jpg",
+      "startTime": 88,
+      "endTime": 113,
+      "startFrame": 2640,
+      "endFrame": 3390,
+      "type": "trend-detail",
+      "trendNumber": 1,
+      "headline": "From Implementer to Orchestrator",
+      "keyPoints": [
+        "System architecture design",
+        "Agent coordination",
+        "Quality evaluation",
+        "Strategic problem decomposition"
+      ],
+      "caseStudy": {
+        "company": "Augment Code",
+        "result": "4-8 month project completed in 2 weeks",
+        "detail": "Using Claude for contextual code understanding"
+      },
+      "narration": "The engineer's role transforms from implementer to orchestrator. The value shifts to system architecture design, agent coordination, quality evaluation, and strategic problem decomposition. Augment Code, using Claude, helped an enterprise customer finish a project estimated at four to eight months in just two weeks.",
+      "transition": "fade",
+      "animationNotes": "Role transformation animation, case study card slides in"
+    },
+    {
+      "id": "capability-divider",
+      "slide": "slide-07.jpg",
+      "startTime": 113,
+      "endTime": 118,
+      "startFrame": 3390,
+      "endFrame": 3540,
+      "type": "section-divider",
+      "headline": "Capability Trends",
+      "subtitle": "What Agents Can Do",
+      "narration": "Capability trends. What agents can do.",
+      "transition": "zoom-in",
+      "animationNotes": "Section divider with category color theme"
+    },
+    {
+      "id": "trend2",
+      "slide": "slide-08.jpg",
+      "startTime": 118,
+      "endTime": 145,
+      "startFrame": 3540,
+      "endFrame": 4350,
+      "type": "trend",
+      "trendNumber": 2,
+      "headline": "Single Agents → Coordinated Teams",
+      "keyPoints": [
+        "Multi-agent systems replace single-agent workflows",
+        "Task decomposition & agent specialization",
+        "Parallel reasoning across separate contexts",
+        "Orchestrator coordinates specialized sub-agents"
+      ],
+      "diagram": "Single agent sequential → Orchestrator with parallel specialized agents",
+      "caseStudy": {
+        "company": "Fountain",
+        "result": "50% faster screening, 2x candidate conversions",
+        "detail": "Fulfillment center staffing: weeks → <72 hours"
+      },
+      "narration": "Trend two: Single agents evolve into coordinated teams. Organizations will harness multiple agents acting together to handle task complexity unimaginable a year ago. Fountain achieved fifty percent faster screening and two-x candidate conversions using Claude for hierarchical multi-agent orchestration, cutting fulfillment center staffing from weeks to less than seventy-two hours.",
+      "transition": "slide-left",
+      "animationNotes": "Multi-agent architecture diagram animates, agents appear one by one"
+    },
+    {
+      "id": "trend3",
+      "slide": "slide-09.jpg",
+      "startTime": 145,
+      "endTime": 175,
+      "startFrame": 4350,
+      "endFrame": 5250,
+      "type": "trend",
+      "trendNumber": 3,
+      "headline": "Long-Running Agents Build Complete Systems",
+      "keyPoints": [
+        "Task horizons: minutes → days/weeks",
+        "Agents adapt, recover, maintain state",
+        "Non-viable projects become feasible",
+        "Path to market accelerates dramatically"
+      ],
+      "caseStudy": {
+        "company": "Rakuten",
+        "result": "7 hours autonomous work, 99.9% accuracy",
+        "detail": "Implementation in 12.5M line codebase (vLLM)"
+      },
+      "narration": "Trend three: Long-running agents build complete systems. Task horizons expand from minutes to days or weeks. Agents handle the messy reality of software development, adapting to discoveries and recovering from failures. At Rakuten, Claude Code implemented an activation vector extraction method in a twelve-point-five million line codebase. Seven hours of autonomous work. Ninety-nine point nine percent numerical accuracy.",
+      "transition": "fade",
+      "animationNotes": "Timeline expanding animation, accuracy counter"
+    },
+    {
+      "id": "trend4",
+      "slide": "slide-10.jpg",
+      "startTime": 175,
+      "endTime": 208,
+      "startFrame": 5250,
+      "endFrame": 6240,
+      "type": "trend",
+      "trendNumber": 4,
+      "headline": "Human Oversight Scales Intelligently",
+      "keyPoints": [
+        "Agents learn when to ask for help",
+        "Agentic quality control becomes standard",
+        "Review shifts from everything to what matters",
+        "Collaboration paradox: 60% use, 0-20% delegation"
+      ],
+      "quote": "I'm primarily using AI in cases where I know what the answer should be or should look like.",
+      "caseStudy": {
+        "company": "CRED",
+        "result": "2x execution speed",
+        "detail": "15M users, shifting developers to higher-value work"
+      },
+      "narration": "Trend four: Human oversight scales through intelligent collaboration. Agents learn when to ask for help rather than blindly attempting every task. Agentic quality control becomes standard. Teams maintain quality and velocity by building systems that handle routine verification while escalating genuinely novel situations. At CRED, serving fifteen million users, Claude-powered development doubled execution speed by shifting developers toward higher-value work.",
+      "transition": "slide-left",
+      "animationNotes": "Oversight flow diagram, quote callout animation"
+    },
+    {
+      "id": "trend5",
+      "slide": "slide-11.jpg",
+      "startTime": 208,
+      "endTime": 238,
+      "startFrame": 6240,
+      "endFrame": 7140,
+      "type": "trend",
+      "trendNumber": 5,
+      "headline": "Agentic Coding Expands to New Surfaces",
+      "keyPoints": [
+        "Legacy languages: COBOL, Fortran, domain-specific",
+        "New users: cybersecurity, ops, design, data science",
+        "Everyone becomes more full-stack",
+        "Coding barrier becomes permeable"
+      ],
+      "caseStudy": {
+        "company": "Legora",
+        "result": "Agentic workflows for legal technology",
+        "detail": "Lawyers creating automations without engineering expertise"
+      },
+      "narration": "Trend five: Agentic coding expands to new surfaces and users. Support expands to legacy languages like COBOL and Fortran. New form factors open agentic coding to non-traditional developers in cybersecurity, operations, design, and data science. The barrier separating people who code from people who don't is becoming more permeable. Everyone becomes more full-stack.",
+      "transition": "fade",
+      "animationNotes": "Expanding circles showing new user types"
+    },
+    {
+      "id": "impact-divider",
+      "slide": "slide-12.jpg",
+      "startTime": 238,
+      "endTime": 243,
+      "startFrame": 7140,
+      "endFrame": 7290,
+      "type": "section-divider",
+      "headline": "Impact Trends",
+      "subtitle": "What Agents May Change in 2026",
+      "narration": "Impact trends. What agents may change in twenty twenty-six.",
+      "transition": "zoom-in",
+      "animationNotes": "Section divider with impact theme colors"
+    },
+    {
+      "id": "trend6",
+      "slide": "slide-13.jpg",
+      "startTime": 243,
+      "endTime": 275,
+      "startFrame": 7290,
+      "endFrame": 8250,
+      "type": "trend",
+      "trendNumber": 6,
+      "headline": "Productivity Gains Reshape Economics",
+      "keyPoints": [
+        "3 multipliers: capabilities, orchestration, human experience",
+        "Timeline compression: weeks → days",
+        "27% = tasks that wouldn't have been done otherwise",
+        "More output volume, not just speed"
+      ],
+      "stats": [
+        { "value": "27%", "label": "new tasks enabled by AI" },
+        { "value": "13,000+", "label": "custom AI solutions at TELUS" },
+        { "value": "500,000+", "label": "hours saved at TELUS" },
+        { "value": "40 min", "label": "saved per AI interaction" }
+      ],
+      "caseStudy": {
+        "company": "TELUS",
+        "result": "13,000+ AI solutions, 500K+ hours saved",
+        "detail": "30% faster engineering code shipping"
+      },
+      "narration": "Trend six: Productivity gains reshape software development economics. Three multipliers drive acceleration: agent capabilities, orchestration improvements, and better use of human experience. Twenty-seven percent of AI-assisted work consists of tasks that wouldn't have been done otherwise. At TELUS, teams created over thirteen thousand custom AI solutions, saving over five hundred thousand hours.",
+      "transition": "slide-left",
+      "animationNotes": "Counter animations for stats, 3 multiplier diagram"
+    },
+    {
+      "id": "trend7",
+      "slide": "slide-14.jpg",
+      "startTime": 275,
+      "endTime": 305,
+      "startFrame": 8250,
+      "endFrame": 9150,
+      "type": "trend",
+      "trendNumber": 7,
+      "headline": "Non-Technical Use Cases Expand",
+      "keyPoints": [
+        "Sales, marketing, legal, operations gain coding ability",
+        "Domain experts implement solutions directly",
+        "Problems not worth engineering time get solved",
+        "Manual processes get automated"
+      ],
+      "stats": [
+        { "value": "89%", "label": "AI adoption at Zapier" },
+        { "value": "800+", "label": "AI agents deployed at Zapier" },
+        { "value": "24h", "label": "review turnaround (was 2-3 days)" }
+      ],
+      "caseStudy": {
+        "company": "Zapier + Anthropic Legal",
+        "result": "89% org-wide AI adoption; 2-3 days → 24h review",
+        "detail": "Lawyers building self-service tools with zero coding experience"
+      },
+      "narration": "Trend seven: Non-technical use cases expand across organizations. Domain experts implement solutions directly, removing the bottleneck of filing tickets and waiting. Zapier achieved eighty-nine percent AI adoption across their entire organization with eight hundred plus AI agents deployed internally. Anthropic's own legal team reduced marketing review turnaround from two to three days down to twenty-four hours.",
+      "transition": "fade",
+      "animationNotes": "Org chart expanding, adoption percentage fill animation"
+    },
+    {
+      "id": "trend8",
+      "slide": "slide-15.jpg",
+      "startTime": 305,
+      "endTime": 333,
+      "startFrame": 9150,
+      "endFrame": 9990,
+      "type": "trend",
+      "trendNumber": 8,
+      "headline": "Security: Defense & Offense Scale Together",
+      "keyPoints": [
+        "Any engineer → security engineer with agents",
+        "Threat actors also scale attacks",
+        "Agentic cyber defense at machine speed",
+        "Balance favors prepared organizations"
+      ],
+      "narration": "Trend eight: Agentic coding improves security defenses, but also offensive uses. Any engineer can become a security engineer with improved agents. But the same capabilities that help defenders also help attackers scale. Agentic cyber defense systems rise to enable security responses at machine speed. The balance favors prepared organizations.",
+      "transition": "slide-left",
+      "animationNotes": "Shield/sword dual animation, balance scale visual"
+    },
+    {
+      "id": "priorities-divider",
+      "slide": "slide-16.jpg",
+      "startTime": 333,
+      "endTime": 338,
+      "startFrame": 9990,
+      "endFrame": 10140,
+      "type": "section-divider",
+      "headline": "Priorities for the Year Ahead",
+      "narration": "Priorities for the year ahead.",
+      "transition": "zoom-in",
+      "animationNotes": "Final section divider"
+    },
+    {
+      "id": "priorities",
+      "slide": "slide-17.jpg",
+      "startTime": 338,
+      "endTime": 375,
+      "startFrame": 10140,
+      "endFrame": 11250,
+      "type": "conclusion",
+      "headline": "Four Priorities for 2026",
+      "keyPoints": [
+        "1. Master multi-agent coordination",
+        "2. Scale human-agent oversight via AI-automated review",
+        "3. Extend agentic coding beyond engineering",
+        "4. Embed security architecture from day one"
+      ],
+      "quote": "The goal isn't to remove humans from the loop—it's to make human expertise count where it matters most.",
+      "narration": "Four areas demand immediate attention. First, mastering multi-agent coordination. Second, scaling human-agent oversight through AI-automated review. Third, extending agentic coding beyond engineering to empower domain experts. Fourth, embedding security architecture from the earliest stages. Organizations that treat agentic coding as a strategic priority will define what becomes possible. The goal isn't to remove humans from the loop. It's to make human expertise count where it matters most.",
+      "transition": "fade",
+      "animationNotes": "4 priorities stagger in, final quote highlight, emphatic close"
+    },
+    {
+      "id": "closing",
+      "slide": "slide-18.jpg",
+      "startTime": 375,
+      "endTime": 380,
+      "startFrame": 11250,
+      "endFrame": 11400,
+      "type": "closing",
+      "headline": "claude.ai",
+      "narration": "claude dot ai",
+      "transition": "fade-out",
+      "animationNotes": "Logo fade, brand signature"
+    }
+  ],
+  "designTokens": {
+    "colorPalette": {
+      "primary": "#D97757",
+      "secondary": "#1A1A2E",
+      "accent": "#E8DDD3",
+      "background": "#FAFAF8",
+      "text": "#1A1A1A",
+      "muted": "#6B7280"
+    },
+    "fonts": {
+      "heading": "Inter, system-ui, sans-serif",
+      "body": "Inter, system-ui, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "transitions": {
+      "default": "fade",
+      "duration": 0.5
+    }
+  },
+  "caseStudies": [
+    { "company": "Augment Code", "result": "4-8 month project → 2 weeks", "trend": 1 },
+    { "company": "Fountain", "result": "50% faster screening, 2x conversions", "trend": 2 },
+    { "company": "Rakuten", "result": "7h autonomous, 99.9% accuracy on 12.5M LOC", "trend": 3 },
+    { "company": "CRED", "result": "2x execution speed, 15M users", "trend": 4 },
+    { "company": "Legora", "result": "Lawyers building automations without coding", "trend": 5 },
+    { "company": "TELUS", "result": "13K+ AI solutions, 500K+ hours saved", "trend": 6 },
+    { "company": "Zapier", "result": "89% org-wide AI adoption, 800+ agents", "trend": 7 },
+    { "company": "Anthropic Legal", "result": "Review: 2-3 days → 24 hours", "trend": 7 }
+  ],
+  "keyStats": [
+    { "value": "60%", "context": "of work uses AI collaboration" },
+    { "value": "0-20%", "context": "of tasks fully delegated" },
+    { "value": "27%", "context": "of AI work = net new tasks" },
+    { "value": "99.9%", "context": "accuracy on Rakuten autonomous task" },
+    { "value": "89%", "context": "org-wide AI adoption at Zapier" },
+    { "value": "500K+", "context": "hours saved at TELUS" },
+    { "value": "2x", "context": "execution speed at CRED" },
+    { "value": "72h", "context": "to staff fulfillment center (was weeks)" }
+  ]
+}

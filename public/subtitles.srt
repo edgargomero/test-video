@@ -1,0 +1,204 @@
+1
+00:00:00,000 --> 00:00:08,380
+2026 Agentic Coding Trends Report.
+How coding agents are reshaping software development.
+
+2
+00:00:08,380 --> 00:00:17,529
+This report covers eight key trends organized in three categories:
+foundation trends, capability trends, and impact trends.
+
+3
+00:00:17,529 --> 00:00:25,610
+In 2025, coding agents moved from experimental tools
+to production systems shipping real features.
+
+4
+00:00:25,610 --> 00:00:35,595
+In 2026, single agents become coordinated teams.
+Tasks that took hours now complete with minimal human intervention.
+
+5
+00:00:35,595 --> 00:00:45,719
+Developers use AI in roughly 60% of their work,
+yet report fully delegating only 0-20% of tasks.
+
+6
+00:00:45,719 --> 00:00:50,945
+Foundation trends. The tectonic shift.
+
+7
+00:00:50,945 --> 00:01:01,340
+Trend 1: The software development lifecycle changes dramatically.
+The most significant change since the graphical user interface.
+
+8
+00:01:01,340 --> 00:01:09,931
+Tactical work of writing, debugging, and maintaining code
+shifts to AI. Engineers focus on architecture and strategy.
+
+9
+00:01:09,931 --> 00:01:18,337
+Traditional onboarding timelines collapse from weeks to hours.
+Engineers become more full-stack across all domains.
+
+10
+00:01:18,337 --> 00:01:22,935
+The engineer's role transforms
+from implementer to orchestrator.
+
+11
+00:01:22,935 --> 00:01:29,901
+Value shifts to system architecture design,
+agent coordination, and quality evaluation.
+
+12
+00:01:29,901 --> 00:01:37,471
+Augment Code, using Claude, helped a customer finish
+a 4-8 month project in just two weeks.
+
+13
+00:01:37,471 --> 00:01:43,601
+Dynamic "surge" staffing becomes possible,
+bringing specialists for specific challenges.
+
+14
+00:01:43,601 --> 00:01:47,130
+Capability trends. What agents can do.
+
+15
+00:01:47,130 --> 00:01:57,303
+Trend 2: Single agents evolve into coordinated teams.
+Multi-agent workflows maximize parallel reasoning.
+
+16
+00:01:57,303 --> 00:02:07,195
+Fountain achieved 50% faster screening and 2x candidate conversions
+using Claude for hierarchical multi-agent orchestration.
+
+17
+00:02:07,195 --> 00:02:13,046
+Staffing a new fulfillment center went
+from weeks to less than 72 hours.
+
+18
+00:02:13,046 --> 00:02:23,452
+Trend 3: Long-running agents build complete systems.
+Task horizons expand from minutes to days or weeks.
+
+19
+00:02:23,452 --> 00:02:31,625
+Agents handle the messy reality: adapting to discoveries,
+recovering from failures, maintaining coherent state.
+
+20
+00:02:31,625 --> 00:02:43,374
+At Rakuten, Claude Code implemented activation vector extraction
+in 12.5M lines of code. 7 hours. 99.9% accuracy.
+
+21
+00:02:43,374 --> 00:02:50,622
+Trend 4: Human oversight scales through
+intelligent collaboration.
+
+22
+00:02:50,622 --> 00:02:55,638
+Agents learn when to ask for help
+rather than blindly attempting every task.
+
+23
+00:02:55,638 --> 00:03:03,719
+Teams handle routine verification automatically
+while escalating novel situations for human input.
+
+24
+00:03:03,719 --> 00:03:09,710
+At CRED, Claude doubled execution speed
+for 15 million users.
+
+25
+00:03:09,710 --> 00:03:20,441
+Trend 5: Agentic coding expands to new surfaces.
+Support for legacy languages like COBOL and Fortran.
+
+26
+00:03:20,441 --> 00:03:28,893
+New form factors open coding to non-traditional developers.
+Cybersecurity, operations, design, and data science.
+
+27
+00:03:28,893 --> 00:03:34,605
+The barrier between "people who code"
+and "people who don't" becomes more permeable.
+
+28
+00:03:34,605 --> 00:03:39,713
+Impact trends. What agents may change in 2026.
+
+29
+00:03:39,713 --> 00:03:49,422
+Trend 6: Productivity gains reshape economics.
+Three multipliers drive step-function acceleration.
+
+30
+00:03:49,422 --> 00:03:55,645
+27% of AI-assisted work consists of tasks
+that wouldn't have been done otherwise.
+
+31
+00:03:55,645 --> 00:04:03,447
+TELUS created 13,000+ custom AI solutions,
+saving over 500,000 hours.
+
+32
+00:04:03,447 --> 00:04:13,713
+Trend 7: Non-technical use cases expand across organizations.
+Domain experts implement solutions directly.
+
+33
+00:04:13,713 --> 00:04:22,955
+Zapier achieved 89% AI adoption across their organization
+with 800+ AI agents deployed internally.
+
+34
+00:04:22,955 --> 00:04:29,875
+Anthropic's legal team reduced review turnaround
+from 2-3 days down to 24 hours.
+
+35
+00:04:29,875 --> 00:04:38,980
+Trend 8: Agentic coding improves security defenses
+but also enables offensive uses.
+
+36
+00:04:38,980 --> 00:04:45,946
+Any engineer can become a security engineer.
+Agentic cyber defense responds at machine speed.
+
+37
+00:04:45,946 --> 00:04:51,333
+The balance favors prepared organizations
+that bake security in from the start.
+
+38
+00:04:51,333 --> 00:04:53,748
+Priorities for the year ahead.
+
+39
+00:04:53,748 --> 00:05:03,521
+Four priorities: multi-agent coordination,
+scaled human oversight, coding beyond engineering,
+
+40
+00:05:03,521 --> 00:05:07,494
+and security-first architecture.
+Organizations treating this as strategic will lead.
+
+41
+00:05:07,494 --> 00:05:14,367
+The goal isn't to remove humans from the loop.
+It's to make human expertise count where it matters most.
+
+42
+00:05:14,367 --> 00:05:16,085
+claude.ai

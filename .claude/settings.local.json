@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s /b \"c:\\\\Users\\\\HP\\\\Documents\\\\GitHub\\\\aequitas-web\\\\src\\\\*\")",
+      "Bash(npm install:*)",
+      "Bash(npm run lint)",
+      "Bash(dir \"C:\\\\Users\\\\HP\\\\.claude\\\\skills\\\\remotion-best-practices\\\\rules\"\")",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx eslint:*)",
+      "Bash(npm run dev)",
+      "Bash(npx remotion:*)",
+      "Bash(node -e:*)",
+      "Bash(git add:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "typescript-sdk",
+    "github",
+    "puppeteer",
+    "slack",
+    "filesystem",
+    "memory-bank",
+    "sequential-thinking",
+    "brave-search",
+    "google-maps",
+    "deep-graph"
+  ]
+}
